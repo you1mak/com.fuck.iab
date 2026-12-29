@@ -49,7 +49,7 @@ android {
             enable true
             reset()
             include(*availableAbis)
-            universalApk availableAbis.size() > 1
+            universalApk false
         }
     }
 
